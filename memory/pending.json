@@ -1,22 +1,6 @@
 [
  {
   "body": "",
-  "caption": "\ud83d\ude80 Unlock $5 off your next home repair \u2013 48\u202fhours only!",
-  "channel": "telegram_manual",
-  "created": 1795736722,
-  "expires": 1795995922,
-  "id": "3de17b9546",
-  "title": "Secure a $5 Perk for Your Home Service \u2013 48\u2011Hour Limited Burst!",
-  "video_lines": [
-   "Need a quick home fix?",
-   "Get $5 off your first service.",
-   "Only 48 hours left!",
-   "Tap the link, book now.",
-   "\ud83d\udc49 https://example.com/track?offer=5off48h"
-  ]
- },
- {
-  "body": "",
   "caption": "\ud83d\udca1 First\u2011time home service? Snatch $5 off \u2013 48\u2011hour express deal! \ud83d\udc49 https://example.com/track?promo=5off48h",
   "channel": "telegram_manual",
   "created": 1795747536,
@@ -47,6 +31,26 @@
    "https://example.com/track?promo=flash48",
    "Fast, reliable service",
    "Limited time \u2013 act now!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "\ud83d\udca1 Grab $5 off any home repair. 48\u2011hour flash \u2013 claim now!",
+  "channel": "telegram_manual",
+  "created": 1796003788,
+  "expires": 1796262988,
+  "id": "e9ca916198",
+  "title": "Unlock a $5 Home Service Bonus \u2013 48\u2011Hour Lightning Deal!",
+  "video_lines": [
+   "\ud83d\ude80 48\u2011Hour Lightning Deal!",
+   "\ud83d\udcb0 $5 OFF your first home service",
+   "\u23f0 Offer expires in 48 hours",
+   "\ud83d\udee0\ufe0f Quick, reliable repairs",
+   "\ud83d\udcf2 Tap the link to claim your voucher",
+   "\ud83d\udd17 https://example.com/track?code=FLASH5",
+   "\u2705 No hidden fees",
+   "\ud83d\udc4d Share with friends who need help",
+   "\u26a1 Act fast \u2013 limited spots!"
   ]
  }
 ]

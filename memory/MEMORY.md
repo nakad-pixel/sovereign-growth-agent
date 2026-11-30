@@ -1,1 +1,1 @@
-Added headline "Grab a $5 Voucher for Your First Home Service – 48‑Hour Countdown!" to memory/skills/short_form_story_with_discount_cta.md for future reuse.
+Added new headline "Unlock a $5 Home Service Bonus – 48‑Hour Lightning Deal!" to memory/skills/short_form_story_with_discount_cta.md as a fresh example for future use.
