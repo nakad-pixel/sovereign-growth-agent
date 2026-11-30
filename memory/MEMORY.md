@@ -1,1 +1,1 @@
-Added new headline "Unlock a $5 Home Service Bonus – 48‑Hour Lightning Deal!" to memory/skills/short_form_story_with_discount_cta.md as a fresh example for future use.
+Added new headline "Claim a $5 Home Service Gift – 48‑Hour Power Burst!" to memory/skills/short-form-story-with-discount-cta.md
