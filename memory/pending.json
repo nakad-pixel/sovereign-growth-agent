@@ -1,47 +1,6 @@
 [
  {
   "body": "",
-  "caption": "\ud83d\udca1 Grab $5 off any home repair. 48\u2011hour flash \u2013 claim now!",
-  "channel": "telegram_manual",
-  "created": 1796003788,
-  "expires": 1796262988,
-  "id": "e9ca916198",
-  "title": "Unlock a $5 Home Service Bonus \u2013 48\u2011Hour Lightning Deal!",
-  "video_lines": [
-   "\ud83d\ude80 48\u2011Hour Lightning Deal!",
-   "\ud83d\udcb0 $5 OFF your first home service",
-   "\u23f0 Offer expires in 48 hours",
-   "\ud83d\udee0\ufe0f Quick, reliable repairs",
-   "\ud83d\udcf2 Tap the link to claim your voucher",
-   "\ud83d\udd17 https://example.com/track?code=FLASH5",
-   "\u2705 No hidden fees",
-   "\ud83d\udc4d Share with friends who need help",
-   "\u26a1 Act fast \u2013 limited spots!"
-  ]
- },
- {
-  "body": "",
-  "caption": "\ud83d\ude80 48\u2011Hour Power Burst! Claim $5 off your first home service. Click the link, book now, and save! \ud83d\udc49 https://nexushomeservices.com/claim?ref=flash48",
-  "channel": "telegram_manual",
-  "created": 1796014643,
-  "expires": 1796273843,
-  "id": "afd1c6626b",
-  "title": "Claim a $5 Home Service Gift \u2013 48\u2011Hour Power Burst!",
-  "video_lines": [
-   "Need a quick home fix?",
-   "We\u2019ve got you covered.",
-   "Grab $5 off your first service.",
-   "Only for the next 48 hours.",
-   "Tap the link below.",
-   "Fast, reliable, affordable.",
-   "Your home, our priority.",
-   "Don\u2019t miss out \u2013 act now!",
-   "Claim your $5 gift today.",
-   "Link: https://nexushomeservices.com/claim?ref=flash48"
-  ]
- },
- {
-  "body": "",
   "caption": "Grab $5 off your first home service \u2013 48\u202fhours only!",
   "channel": "telegram_manual",
   "created": 1796057353,
@@ -59,6 +18,27 @@
    "Your home, our priority.",
    "Save money, get peace of mind.",
    "Click & claim your $5 boost!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Get $5 off your first home repair \u2013 only 48\u202fhours left! Tap to claim now.",
+  "channel": "telegram_manual",
+  "created": 1796301051,
+  "expires": 1796560251,
+  "id": "9217e1b979",
+  "title": "Score a $5 Home Repair Bonus \u2013 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Need a quick home fix?",
+   "Grab $5 off your first service!",
+   "Only 48\u202fhours to act",
+   "Click the link below",
+   "Fast, reliable pros",
+   "No hidden fees",
+   "Your home, fixed today",
+   "Limited time \u2013 don\u2019t miss out",
+   "Claim your bonus now!",
+   "\u2705"
   ]
  }
 ]
