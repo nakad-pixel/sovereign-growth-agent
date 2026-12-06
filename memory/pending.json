@@ -1,44 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Get $5 off your first home repair \u2013 only 48\u202fhours left! Tap to claim now.",
-  "channel": "telegram_manual",
-  "created": 1796301051,
-  "expires": 1796560251,
-  "id": "9217e1b979",
-  "title": "Score a $5 Home Repair Bonus \u2013 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "Need a quick home fix?",
-   "Grab $5 off your first service!",
-   "Only 48\u202fhours to act",
-   "Click the link below",
-   "Fast, reliable pros",
-   "No hidden fees",
-   "Your home, fixed today",
-   "Limited time \u2013 don\u2019t miss out",
-   "Claim your bonus now!",
-   "\u2705"
-  ]
- },
- {
-  "body": "",
-  "caption": "Limited 48\u2011hour offer \u2013 claim your $5 credit now! \ud83d\udc49 https://example.com/claim?ref=quickwin",
-  "channel": "telegram_manual",
-  "created": 1796311911,
-  "expires": 1796571111,
-  "id": "a334c90083",
-  "title": "Snap a $5 Home Repair Credit \u2013 48\u2011Hour Quick Win!",
-  "video_lines": [
-   "Need a home repair?",
-   "Get $5 off instantly",
-   "Only for the next 48 hours",
-   "Tap the link below",
-   "Secure your credit now",
-   "Don't miss out!"
-  ]
- },
- {
-  "body": "",
   "caption": "Grab $5 off your first home repair. Offer ends in 48\u202fhrs \u2013 click the link to claim now!",
   "channel": "telegram_manual",
   "created": 1796374004,
@@ -54,6 +16,22 @@
    "Your home, fixed right.",
    "Limited time \u2013 don\u2019t miss out.",
    "Click now, fix today!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "\ud83d\ude80 48\u2011hour flash: $5 off your first home service. Tap the link, claim now!",
+  "channel": "telegram_manual",
+  "created": 1796582564,
+  "expires": 1796841764,
+  "id": "7970cf4d54",
+  "title": "Grab a $5 Home Service Boost \u2013 48\u2011Hour Turbo Deal!",
+  "video_lines": [
+   "Grab $5 OFF \u2013 48\u2011hour ONLY!",
+   "Your home service, $5 cheaper",
+   "Tap the link, claim instantly",
+   "Limited slots \u2013 act fast!",
+   "Enjoy a spotless home today"
   ]
  }
 ]
