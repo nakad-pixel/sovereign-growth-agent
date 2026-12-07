@@ -1,25 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Grab $5 off your first home repair. Offer ends in 48\u202fhrs \u2013 click the link to claim now!",
-  "channel": "telegram_manual",
-  "created": 1796374004,
-  "expires": 1796633204,
-  "id": "b4959361e5",
-  "title": "Collect $5 Home Fix Credit \u2013 48\u2011Hour Quick Sprint!",
-  "video_lines": [
-   "Need a fast home fix?",
-   "Get $5 off your first service.",
-   "48\u2011hour quick sprint \u2013 act now!",
-   "Tap the link below to claim.",
-   "No strings, just savings.",
-   "Your home, fixed right.",
-   "Limited time \u2013 don\u2019t miss out.",
-   "Click now, fix today!"
-  ]
- },
- {
-  "body": "",
   "caption": "\ud83d\ude80 48\u2011hour flash: $5 off your first home service. Tap the link, claim now!",
   "channel": "telegram_manual",
   "created": 1796582564,
@@ -53,6 +34,22 @@
    "Offer ends in 48 hours.",
    "Your home, our service.",
    "Don't miss out!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Your next home repair just got $5 cheaper \u2013 48\u2011hour flash!",
+  "channel": "telegram_manual",
+  "created": 1796662581,
+  "expires": 1796921781,
+  "id": "348e86630d",
+  "title": "Seize a $5 Home Service Perk \u2013 48\u2011Hour Rapid Reward!",
+  "video_lines": [
+   "\ud83d\ude80 48\u2011hour flash \u2013 act fast!",
+   "\ud83d\udcb0 Grab $5 off your first home service",
+   "\ud83d\udd27 Simple steps: click, claim, schedule",
+   "\ud83d\udd17 https://example.com/claim?ref=flash48",
+   "\u23f0 Offer ends in 48\u202fhours \u2013 don\u2019t miss out!"
   ]
  }
 ]
