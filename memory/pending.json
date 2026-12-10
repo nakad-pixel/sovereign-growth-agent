@@ -1,43 +1,6 @@
 [
  {
   "body": "",
-  "caption": "\ud83d\ude80 48\u2011hour flash: $5 off your first home service. Tap the link, claim now!",
-  "channel": "telegram_manual",
-  "created": 1796582564,
-  "expires": 1796841764,
-  "id": "7970cf4d54",
-  "title": "Grab a $5 Home Service Boost \u2013 48\u2011Hour Turbo Deal!",
-  "video_lines": [
-   "Grab $5 OFF \u2013 48\u2011hour ONLY!",
-   "Your home service, $5 cheaper",
-   "Tap the link, claim instantly",
-   "Limited slots \u2013 act fast!",
-   "Enjoy a spotless home today"
-  ]
- },
- {
-  "body": "",
-  "caption": "\ud83d\udca5 $5 Home Service Credit \u2013 48\u2011Hour Exclusive! Click to claim now!",
-  "channel": "telegram_manual",
-  "created": 1796593390,
-  "expires": 1796852590,
-  "id": "3d80326c5e",
-  "title": "Get a $5 Home Service Gift Card \u2013 48\u2011Hour Exclusive Window!",
-  "video_lines": [
-   "\ud83d\ude80 48\u2011Hour Flash Offer!",
-   "Get $5 off your first home service.",
-   "No strings attached.",
-   "Just tap the link below.",
-   "Limited time \u2013 act fast!",
-   "Secure your credit now.",
-   "Visit: https://example.com/claim?ref=flash48",
-   "Offer ends in 48 hours.",
-   "Your home, our service.",
-   "Don't miss out!"
-  ]
- },
- {
-  "body": "",
   "caption": "Your next home repair just got $5 cheaper \u2013 48\u2011hour flash!",
   "channel": "telegram_manual",
   "created": 1796662581,
@@ -50,6 +13,25 @@
    "\ud83d\udd27 Simple steps: click, claim, schedule",
    "\ud83d\udd17 https://example.com/claim?ref=flash48",
    "\u23f0 Offer ends in 48\u202fhours \u2013 don\u2019t miss out!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "\ud83d\udca1 Earn $5 off your first home repair \u2013 claim within 48\u202fhours! \ud83d\udc49 https://example.com/track?ref=telegram",
+  "channel": "telegram_manual",
+  "created": 1796881264,
+  "expires": 1797140464,
+  "id": "6e63ee387d",
+  "title": "Earn a $5 Home Fix Perk \u2013 48\u2011Hour Rapid Reward!",
+  "video_lines": [
+   "Need a quick home fix?",
+   "Earn $5 off instantly!",
+   "Only 48\u202fhours to claim",
+   "Tap the link below",
+   "Your home, fixed fast",
+   "Limited time \u2013 act now!",
+   "Save money, stay safe",
+   "Click, book, enjoy!"
   ]
  }
 ]
