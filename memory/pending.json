@@ -1,22 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Your next home repair just got $5 cheaper \u2013 48\u2011hour flash!",
-  "channel": "telegram_manual",
-  "created": 1796662581,
-  "expires": 1796921781,
-  "id": "348e86630d",
-  "title": "Seize a $5 Home Service Perk \u2013 48\u2011Hour Rapid Reward!",
-  "video_lines": [
-   "\ud83d\ude80 48\u2011hour flash \u2013 act fast!",
-   "\ud83d\udcb0 Grab $5 off your first home service",
-   "\ud83d\udd27 Simple steps: click, claim, schedule",
-   "\ud83d\udd17 https://example.com/claim?ref=flash48",
-   "\u23f0 Offer ends in 48\u202fhours \u2013 don\u2019t miss out!"
-  ]
- },
- {
-  "body": "",
   "caption": "\ud83d\udca1 Earn $5 off your first home repair \u2013 claim within 48\u202fhours! \ud83d\udc49 https://example.com/track?ref=telegram",
   "channel": "telegram_manual",
   "created": 1796881264,
@@ -53,6 +37,27 @@
    "Click, claim, repair",
    "Act fast!",
    "https://example.com/claim?ref=flash"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Get $5 off any home repair in the next 48\u202fhours. Tap to claim now!",
+  "channel": "telegram_manual",
+  "created": 1796959082,
+  "expires": 1797218282,
+  "id": "be0aeae70b",
+  "title": "Claim a $5 Home Repair Bonus \u2013 48\u2011Hour Lightning Window!",
+  "video_lines": [
+   "Need a quick home fix?",
+   "We\u2019re giving you $5 off any repair.",
+   "Only for the next 48 hours.",
+   "Tap the link below to claim now.",
+   "Limited spots \u2013 act fast!",
+   "Your home, our help.",
+   "No strings attached.",
+   "Click, redeem, relax.",
+   "Offer ends soon.",
+   "Don\u2019t miss out!"
   ]
  }
 ]
