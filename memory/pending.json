@@ -1,25 +1,6 @@
 [
  {
   "body": "",
-  "caption": "\ud83d\udca1 Earn $5 off your first home repair \u2013 claim within 48\u202fhours! \ud83d\udc49 https://example.com/track?ref=telegram",
-  "channel": "telegram_manual",
-  "created": 1796881264,
-  "expires": 1797140464,
-  "id": "6e63ee387d",
-  "title": "Earn a $5 Home Fix Perk \u2013 48\u2011Hour Rapid Reward!",
-  "video_lines": [
-   "Need a quick home fix?",
-   "Earn $5 off instantly!",
-   "Only 48\u202fhours to claim",
-   "Tap the link below",
-   "Your home, fixed fast",
-   "Limited time \u2013 act now!",
-   "Save money, stay safe",
-   "Click, book, enjoy!"
-  ]
- },
- {
-  "body": "",
   "caption": "Claim a $5 voucher for any home repair \u2013 48\u202fhours only!",
   "channel": "telegram_manual",
   "created": 1796892099,
@@ -57,6 +38,25 @@
    "No strings attached.",
    "Click, redeem, relax.",
    "Offer ends soon.",
+   "Don\u2019t miss out!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Grab $5 off your next home repair \u2013 act in 48\u202fhrs! \ud83d\udc49 https://example.com/claim?src=telegram",
+  "channel": "telegram_manual",
+  "created": 1797141436,
+  "expires": 1797400636,
+  "id": "6a6a4c68bd",
+  "title": "Unlock a $5 Home Fix Bonus \u2013 48\u2011Hour Power Play!",
+  "video_lines": [
+   "Need a quick home fix?",
+   "$5 off, just for you",
+   "Only 48 hours left",
+   "Tap the link now",
+   "Fast, easy, reliable",
+   "Your home, our care",
+   "Limited time offer",
    "Don\u2019t miss out!"
   ]
  }
