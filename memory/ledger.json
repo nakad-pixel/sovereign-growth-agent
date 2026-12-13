@@ -7,7 +7,7 @@
    "telegram_manual": 1
   }
  },
- "last_run": "2026-12-13T05:57Z",
+ "last_run": "2026-12-13T08:58Z",
  "paused": false,
  "tg_offset": 779823898,
  "titles": [
@@ -69,6 +69,7 @@
   "earn-a-5-home-fix-perk-48-hour-rapid-reward",
   "snag-a-5-home-repair-voucher-48-hour-flash-window",
   "claim-a-5-home-repair-bonus-48-hour-lightning-window",
-  "unlock-a-5-home-fix-bonus-48-hour-power-play"
+  "unlock-a-5-home-fix-bonus-48-hour-power-play",
+  "capture-a-5-home-upgrade-bonus-48-hour-sprint-offer"
  ]
 }
