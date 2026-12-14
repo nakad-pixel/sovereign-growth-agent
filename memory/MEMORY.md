@@ -1,1 +1,1 @@
-Added headline "Capture a $5 Home Upgrade Bonus – 48‑Hour Sprint Offer!" to memory/skills/short-form-story-with-discount-cta.md for future reuse.
+Added new headline "Score a $5 Home Comfort Boost – 48‑Hour Flash Sprint!" to memory/skills/short-form-story-with-discount-cta.md for future reuse.
