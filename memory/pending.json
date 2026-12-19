@@ -36,5 +36,26 @@
    "Claim now: https://example.com/claim?ref=telegram",
    "Elevate Your Space today!"
   ]
+ },
+ {
+  "body": "",
+  "caption": "Give your space a fresh look for just $5 \u2013 48\u202fhours only!",
+  "channel": "telegram_manual",
+  "created": 1797687666,
+  "expires": 1797946866,
+  "id": "bc2a3d14e1",
+  "title": "Transform Your Home \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Ready for a quick home upgrade?",
+   "$5 off any service, 48\u2011hour flash!",
+   "Transform your home today",
+   "Tap the link below to claim",
+   "Limited time \u2013 act now!",
+   "Your discount code: FLASH5",
+   "Click, book, enjoy!",
+   "Offer ends in 48\u202fhrs",
+   "Don\u2019t miss out!",
+   "https://example.com/discount?ref=story"
+  ]
  }
 ]
