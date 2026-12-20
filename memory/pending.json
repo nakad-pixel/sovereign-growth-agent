@@ -36,5 +36,26 @@
    "Don\u2019t miss out!",
    "https://example.com/discount?ref=story"
   ]
+ },
+ {
+  "body": "",
+  "caption": "\ud83d\udd25 Ignite Your Haven! Get $5 off any home upgrade. 48\u2011hour flash \u2013 claim now \ud83d\udc49 https://example.com/offer?ref=telegram",
+  "channel": "telegram_manual",
+  "created": 1797774383,
+  "expires": 1798033583,
+  "id": "5934d9ff06",
+  "title": "Ignite Your Haven \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "\ud83d\ude80 Ignite Your Haven!",
+   "Get $5 off home upgrades",
+   "Only 48 hours left",
+   "Tap the link to claim now",
+   "Upgrade your space today",
+   "Limited time, act fast!",
+   "Your dream home, $5 closer",
+   "Click, claim, enjoy",
+   "Offer ends soon",
+   "Don't miss out!"
+  ]
  }
 ]
