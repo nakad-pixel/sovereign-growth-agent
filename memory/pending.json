@@ -1,23 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Ready to upgrade your home? Grab $5 off any repair service \u2014 only 48\u202fhours left! \ud83d\udc49 https://example.com/claim?ref=telegram",
-  "channel": "telegram_manual",
-  "created": 1797676821,
-  "expires": 1797936021,
-  "id": "c077804e90",
-  "title": "Elevate Your Space \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "\ud83c\udfe0 Want a cozier home?",
-   "Get $5 off any repair service.",
-   "Only for the next 48\u202fhours.",
-   "No code needed \u2013 just click.",
-   "Claim now: https://example.com/claim?ref=telegram",
-   "Elevate Your Space today!"
-  ]
- },
- {
-  "body": "",
   "caption": "Give your space a fresh look for just $5 \u2013 48\u202fhours only!",
   "channel": "telegram_manual",
   "created": 1797687666,
@@ -56,6 +39,27 @@
    "Click, claim, enjoy",
    "Offer ends soon",
    "Don't miss out!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Revitalize Your Sanctuary with a $5 discount \u2013 48\u2011hour flash deal! Claim now: https://example.com/offer?ref=telegram",
+  "channel": "telegram_manual",
+  "created": 1797942973,
+  "expires": 1798202173,
+  "id": "0f5b478b15",
+  "title": "Revitalize Your Sanctuary \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Your home deserves a fresh start.",
+   "Revitalize Your Sanctuary today.",
+   "Grab a $5 discount \u2013 only 48 hours!",
+   "Fast, reliable home repair services.",
+   "Click the link, claim your savings.",
+   "Limited time \u2013 act now!",
+   "Upgrade comfort without breaking the bank.",
+   "Trusted pros, happy homes.",
+   "Don't miss out \u2013 offer ends soon.",
+   "Tap to claim: https://example.com/offer?ref=telegram"
   ]
  }
 ]
