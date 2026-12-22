@@ -40,5 +40,21 @@
    "Don't miss out \u2013 offer ends soon.",
    "Tap to claim: https://example.com/offer?ref=telegram"
   ]
+ },
+ {
+  "body": "",
+  "caption": "Amplify Your Retreat \u2013 $5 Discount, 48\u2011Hour Flash Offer! \ud83d\udc49 https://example.com/track?promo=amplify",
+  "channel": "telegram_manual",
+  "created": 1797953814,
+  "expires": 1798213014,
+  "id": "fe70df2dca",
+  "title": "Amplify Your Retreat \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Amplify Your Retreat",
+   "$5 off \u2013 48\u202fhours only",
+   "Refresh your home comfort",
+   "Tap the link to claim now",
+   "Limited time \u2013 act fast!"
+  ]
  }
 ]
