@@ -1,43 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Revitalize Your Sanctuary with a $5 discount \u2013 48\u2011hour flash deal! Claim now: https://example.com/offer?ref=telegram",
-  "channel": "telegram_manual",
-  "created": 1797942973,
-  "expires": 1798202173,
-  "id": "0f5b478b15",
-  "title": "Revitalize Your Sanctuary \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "Your home deserves a fresh start.",
-   "Revitalize Your Sanctuary today.",
-   "Grab a $5 discount \u2013 only 48 hours!",
-   "Fast, reliable home repair services.",
-   "Click the link, claim your savings.",
-   "Limited time \u2013 act now!",
-   "Upgrade comfort without breaking the bank.",
-   "Trusted pros, happy homes.",
-   "Don't miss out \u2013 offer ends soon.",
-   "Tap to claim: https://example.com/offer?ref=telegram"
-  ]
- },
- {
-  "body": "",
-  "caption": "Amplify Your Retreat \u2013 $5 Discount, 48\u2011Hour Flash Offer! \ud83d\udc49 https://example.com/track?promo=amplify",
-  "channel": "telegram_manual",
-  "created": 1797953814,
-  "expires": 1798213014,
-  "id": "fe70df2dca",
-  "title": "Amplify Your Retreat \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "Amplify Your Retreat",
-   "$5 off \u2013 48\u202fhours only",
-   "Refresh your home comfort",
-   "Tap the link to claim now",
-   "Limited time \u2013 act fast!"
-  ]
- },
- {
-  "body": "",
   "caption": "Upgrade your personal oasis with a $5 discount \u2013 48\u202fhours only! \ud83d\udc49 https://example.com/discount?utm_source=telegram",
   "channel": "telegram_manual",
   "created": 1798046038,
@@ -55,6 +18,22 @@
    "Don\u2019t miss out \u2013 transform today",
    "Your oasis awaits \u2013 click now",
    "#HomeComfort #FlashDeal"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Give your home a quick comfort boost \u2013 $5 off for 48\u202fhours only! \ud83d\udc49 https://example.com/offer?ref=telegram",
+  "channel": "telegram_manual",
+  "created": 1798218807,
+  "expires": 1798478007,
+  "id": "ea3eb20a18",
+  "title": "Nurture Your Cozy Corner \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Slide\u202f1: Your space deserves a little love.",
+   "Slide\u202f2: Nurture your cozy corner today!",
+   "Slide\u202f3: $5\u202fOFF \u2013 48\u2011hour flash deal!",
+   "Slide\u202f4: Click the link, claim your discount.",
+   "Slide\u202f5: Comfort starts now."
   ]
  }
 ]
