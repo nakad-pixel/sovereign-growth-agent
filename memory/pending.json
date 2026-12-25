@@ -35,5 +35,22 @@
    "Slide\u202f4: Click the link, claim your discount.",
    "Slide\u202f5: Comfort starts now."
   ]
+ },
+ {
+  "body": "",
+  "caption": "Spark Your Home Haven \u2013 $5 Discount, 48\u2011Hour Flash Offer! \ud83c\udf1f\nUpgrade your space today and save $5 on your first home service. \u23f0 Only 48\u202fhours left! \ud83d\udc49 https://example.com/discount?utm_source=telegram",
+  "channel": "telegram_manual",
+  "created": 1798229635,
+  "expires": 1798488835,
+  "id": "dd0ca3d607",
+  "title": "Spark Your Home Haven \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Ready to upgrade your space?",
+   "Grab a $5 discount today.",
+   "Only 48 hours left!",
+   "Click the link, claim now.",
+   "Make your home cozy and bright.",
+   "Limited time, act fast!"
+  ]
  }
 ]
