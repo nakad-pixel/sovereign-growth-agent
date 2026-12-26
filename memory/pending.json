@@ -31,5 +31,21 @@
    "Make your home cozy and bright.",
    "Limited time, act fast!"
   ]
+ },
+ {
+  "body": "",
+  "caption": "Give your space a fresh look! Claim $5 off our makeover kit \u2013 only 48\u202fhours left \ud83d\udc49 https://example.com/offer?ref=telegram",
+  "channel": "telegram_manual",
+  "created": 1798312591,
+  "expires": 1798571791,
+  "id": "39da609b7e",
+  "title": "Reimagine Your Dwelling \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Reimagine your dwelling today.",
+   "Save $5 on our top makeover kit.",
+   "48\u202fhours only \u2013 act now!",
+   "Tap the link and claim your discount.",
+   "Turn your home into a haven."
+  ]
  }
 ]
