@@ -35,5 +35,26 @@
    "\ud83d\udd17 Tap the link to claim",
    "\ud83d\udc49 https://example.com/offer?utm_source=telegram&utm_medium=story&utm_campaign=cultivate_abode"
   ]
+ },
+ {
+  "body": "",
+  "caption": "Upgrade your home for just $5 \u2013 limited 48\u2011hour flash sale! \ud83d\udc49 https://example.com/track?promo=elevate",
+  "channel": "telegram_manual",
+  "created": 1798577722,
+  "expires": 1798836922,
+  "id": "7abc4f82e8",
+  "title": "Elevate Your Living Space \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Ready to transform your space?",
+   "Elevate your living space today.",
+   "Get $5 off our premium home upgrade.",
+   "Only 48 hours left \u2013 act fast!",
+   "Click the link and claim now.",
+   "Limited spots, unlimited comfort.",
+   "Your dream home is a click away.",
+   "Don't miss out \u2013 offer expires soon.",
+   "Join happy homeowners now.",
+   "Tap to save $5 instantly!"
+  ]
  }
 ]
