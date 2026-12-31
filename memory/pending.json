@@ -1,27 +1,6 @@
 [
  {
   "body": "",
-  "caption": "\ud83c\udfe1 Refresh Your Nest today! Grab a $5 discount \u2013 only 48\u202fhours left. Click the link, claim your savings, and give your home a fresh vibe. \ud83d\udc49 https://example.com/track?offer=refresh-nest",
-  "channel": "telegram_manual",
-  "created": 1798490805,
-  "expires": 1798750005,
-  "id": "f4aed4b154",
-  "title": "Refresh Your Nest \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "Slide 1: Your home deserves a fresh start.",
-   "Slide 2: Refresh Your Nest \u2013 limited $5 discount!",
-   "Slide 3: Only 48\u202fhours to claim \u2013 act fast!",
-   "Slide 4: Click the link below to unlock savings.",
-   "Slide 5: Transform your space without breaking the bank.",
-   "Slide 6: Simple steps, big impact.",
-   "Slide 7: Offer expires in 48\u202fhours \u2013 don\u2019t miss out!",
-   "Slide 8: Join dozens who\u2019ve refreshed their homes today.",
-   "Slide 9: Your nest, your style, now $5 cheaper.",
-   "Slide 10: Tap now \u2192 https://example.com/track?offer=refresh-nest"
-  ]
- },
- {
-  "body": "",
   "caption": "Cultivate Your Abode \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
   "channel": "telegram_manual",
   "created": 1798501632,
@@ -55,6 +34,23 @@
    "Don't miss out \u2013 offer expires soon.",
    "Join happy homeowners now.",
    "Tap to save $5 instantly!"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Upgrade your space in 48\u202fhours \u2013 $5 off!",
+  "channel": "telegram_manual",
+  "created": 1798750275,
+  "expires": 1799009475,
+  "id": "2017930d17",
+  "title": "Transform Your Dream Nook \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Ready to upgrade your space?",
+   "Transform Your Dream Nook today!",
+   "Grab a $5 discount \u2013 only 48\u202fhours.",
+   "Swipe up to claim your code: DREAM5",
+   "Limited spots, act fast!",
+   "Your perfect nook awaits."
   ]
  }
 ]
