@@ -1,22 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Cultivate Your Abode \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "channel": "telegram_manual",
-  "created": 1798501632,
-  "expires": 1798760832,
-  "id": "750d090d82",
-  "title": "Cultivate Your Abode \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "\ud83c\udf31 Cultivate Your Abode",
-   "\ud83d\udc9a Save $5 Today",
-   "\u23f0 48\u2011Hour Flash Offer",
-   "\ud83d\udd17 Tap the link to claim",
-   "\ud83d\udc49 https://example.com/offer?utm_source=telegram&utm_medium=story&utm_campaign=cultivate_abode"
-  ]
- },
- {
-  "body": "",
   "caption": "Upgrade your home for just $5 \u2013 limited 48\u2011hour flash sale! \ud83d\udc49 https://example.com/track?promo=elevate",
   "channel": "telegram_manual",
   "created": 1798577722,
@@ -51,6 +35,23 @@
    "Swipe up to claim your code: DREAM5",
    "Limited spots, act fast!",
    "Your perfect nook awaits."
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Turn your space into a calm haven \u2013 grab $5 off in the next 48\u202fhrs!",
+  "channel": "telegram_manual",
+  "created": 1798766602,
+  "expires": 1799025802,
+  "id": "f2078c0a90",
+  "title": "Ignite Your Serene Suite \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Ready to revamp your sanctuary?",
+   "Ignite your serene suite with a fresh look.",
+   "For 48\u202fhours only, save $5 on our premium makeover kit.",
+   "Click the link, claim your discount, and start transforming.",
+   "Limited time \u2013 don\u2019t let this spark fade!",
+   "\ud83d\udc49 https://nexusweb.systems/discount?code=FLASH5"
   ]
  }
 ]
