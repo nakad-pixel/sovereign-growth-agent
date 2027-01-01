@@ -1,27 +1,6 @@
 [
  {
   "body": "",
-  "caption": "Upgrade your home for just $5 \u2013 limited 48\u2011hour flash sale! \ud83d\udc49 https://example.com/track?promo=elevate",
-  "channel": "telegram_manual",
-  "created": 1798577722,
-  "expires": 1798836922,
-  "id": "7abc4f82e8",
-  "title": "Elevate Your Living Space \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
-  "video_lines": [
-   "Ready to transform your space?",
-   "Elevate your living space today.",
-   "Get $5 off our premium home upgrade.",
-   "Only 48 hours left \u2013 act fast!",
-   "Click the link and claim now.",
-   "Limited spots, unlimited comfort.",
-   "Your dream home is a click away.",
-   "Don't miss out \u2013 offer expires soon.",
-   "Join happy homeowners now.",
-   "Tap to save $5 instantly!"
-  ]
- },
- {
-  "body": "",
   "caption": "Upgrade your space in 48\u202fhours \u2013 $5 off!",
   "channel": "telegram_manual",
   "created": 1798750275,
@@ -52,6 +31,27 @@
    "Click the link, claim your discount, and start transforming.",
    "Limited time \u2013 don\u2019t let this spark fade!",
    "\ud83d\udc49 https://nexusweb.systems/discount?code=FLASH5"
+  ]
+ },
+ {
+  "body": "",
+  "caption": "Give your space a fresh, calming boost. 48\u202fh only \u2013 claim $5 off! \ud83d\udc49 https://example.com/discount?utm_source=telegram",
+  "channel": "telegram_manual",
+  "created": 1798839738,
+  "expires": 1799098938,
+  "id": "6a0d4bffd4",
+  "title": "Revitalize Your Tranquil Retreat \u2013 $5 Discount, 48\u2011Hour Flash Offer!",
+  "video_lines": [
+   "Step into a calmer home today",
+   "Your tranquil retreat awaits",
+   "Refresh your vibe with a $5 discount",
+   "Only 48\u202fh to claim",
+   "Tap the link and transform now",
+   "Limited time, unlimited peace",
+   "Don\u2019t miss this flash offer",
+   "Click, save, and relax",
+   "Your oasis is a tap away",
+   "Act fast \u2013 offer ends soon"
   ]
  }
 ]
